@@ -2,7 +2,7 @@ import{test,expect} from '@playwright/test';
 
 test('mobile purchase',async ({page})=>{
     await page.goto('https://www.starhub.com/personal.html');
-     await page.locator('//div[text()="Mobile"]').hover();
+     await page.locator('xpath=//h5[text()="Mobile"]').hover();
      await page.getByRole('button',{name:'Samsung'}).click();
      await page.locator('xpath=(//b[text()="Buy now"])[1]').click();
      await page.getByRole('button',{name:'Next'}).click();
@@ -12,7 +12,7 @@ test('mobile purchase',async ({page})=>{
 })
 test('deviceplus plan',async ({page})=>{
     await page.goto('https://www.starhub.com/personal.html');
-    await page.locator('//div[text()="Mobile"]').hover();
+    await page.locator('xpath=//h5[text()="Mobile"]').hover();
     await page.getByRole('button',{name:'All Phones'}).click();
     await page.getByText('iPhone 18 Pro Max').click();
     await page.getByRole('button',{name:'Next'}).click();
@@ -23,7 +23,7 @@ test('deviceplus plan',async ({page})=>{
 })
 test('deviceplusaddon',async ({page})=>{
     await page.goto('https://www.starhub.com/personal.html');
-    await page.locator('//div[text()="Mobile"]').hover();
+    await page.locator('xpath=//h5[text()="Mobile"]').hover();
     await page.getByRole('button',{name:'All Phones'}).click();
     await page.getByText('iPhone 18 Pro Max').click();
     await page.getByRole('button',{name:'Next'}).click();
